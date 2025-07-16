@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct MyQuizzAppApp: App {
@@ -13,5 +14,6 @@ struct MyQuizzAppApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: [Question.self, QuizSet.self, QuizHistory.self])
     }
 }
