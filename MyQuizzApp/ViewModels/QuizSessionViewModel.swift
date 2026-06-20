@@ -7,7 +7,7 @@
 
 import Foundation
 import Observation
-import SwiftUICore
+import SwiftUI
 
 @Observable
 class QuizSessionViewModel {

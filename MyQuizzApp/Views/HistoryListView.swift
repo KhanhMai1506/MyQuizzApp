@@ -47,11 +47,11 @@ struct HistoryListView: View {
                         }
                         .listStyle(.plain)
                         .animation(.easeInOut, value: histories)
+                        .searchable(text: $viewModel.searchText, prompt: "Tìm theo tên bộ đề....")
                     }
                 }
                 
             }
-            .searchable(text: $viewModel.searchText, prompt: "Tìm theo tên bộ đề....")
             .navigationTitle("📊 Lịch sử làm bài")
             .navigationDestination(for: HistoryRoute.self) { route in
                 switch route {
